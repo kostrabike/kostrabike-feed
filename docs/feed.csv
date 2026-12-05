@@ -68,8 +68,8 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1080018286,1080018286,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M/L,"Ocean Wave",2,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16808_tjd5100101.jpg?6ac8fa62
 108001828644,108001828644,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M/L,"Ocean Wave",1,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11192_tjd5100101.jpg?6ac8fa62
 1080018284,1080018284,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,S,"Ocean Wave",1,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11303_5hh5100101.jpg?6ac8fa62
-1080018185,1080018185,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M,"Stealth Chrome",6,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11189_ojd5100101.jpg?6ac8fa62
-1080018186,1080018186,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M/L,"Stealth Chrome",3,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11195_pjd5100101.jpg?6ac8fa62
+1080018185,1080018185,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M,"Stealth Chrome",5,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11189_ojd5100101.jpg?6ac8fa62
+1080018186,1080018186,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M/L,"Stealth Chrome",2,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11195_pjd5100101.jpg?6ac8fa62
 1080018184,1080018184,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,S,"Stealth Chrome",2,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11198_njd5100101.jpg?6ac8fa62
 1080014187,1080014187,Giant,"Revolt 1",2026,BICYCLE,GRAVEL,NEW,,L,"Alpine Green",4,1849.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11204_mjd5100101.jpg?6ac8fa62
 1080014185,1080014185,Giant,"Revolt 1",2026,BICYCLE,GRAVEL,NEW,,M,"Alpine Green",1,1849.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11207_ljd5100101.jpg?6ac8fa62
@@ -167,7 +167,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1096061145,1096061145,Giant,"TCR Advanced Pro 1-Di2",2026,BICYCLE,ROAD,NEW,,M,"Tech Silver",3,4769.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12500_t6i5100101.jpg?6ac8fa62
 1096061146,1096061146,Giant,"TCR Advanced Pro 1-Di2",2026,BICYCLE,ROAD,NEW,,M/L,"Tech Silver",1,4769.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/14024_t6i5100101.jpg?6ac8fa62
 2202016108,2202016108,Giant,"TCX Advanced Pro 2",2023,BICYCLE,ROAD,NEW,,XL,"Amber Glow",2,2000.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/18548_pwv2100101.jpg?6af50d54
-5090006208W,5090006208W,Giant,"Talon-E+ 1",2027,BICYCLE,EBIKE,NEW,,XL,Almond,1,3099.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20390_6nn6100101.jpg?6b08d3cf
+5090006208W,5090006208W,Giant,"Talon-E+ 1",2027,BICYCLE,EBIKE,NEW,,XL,Almond,1,3099.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20390-1_pictureprovider.jpg?6b135fd0
 1109001107,1109001107,Giant,"Trance Advanced 29 1",2024,BICYCLE,MTB,NEW,,L,"Blue Dragonfly",1,4917.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12317_mli4100101.jpg?6ac8fa62
 1109001105,1109001105,Giant,"Trance Advanced 29 1",2024,BICYCLE,MTB,NEW,,M,"Blue Dragonfly",1,4917.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/3873-2_mli4100101.jpg?6ac8fa62
 1109002107,1109002107,Giant,"Trance Advanced 29 2",2024,BICYCLE,MTB,NEW,,L,Carbon/Supernova,1,3500.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/3807-2_uli4100101.jpg?6ac8fa62
@@ -216,7 +216,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1036013105,1036013105,Liv,"EnviLiv Advanced 1",2026,BICYCLE,ROAD,NEW,,M,Thundercloud,1,4399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12608_dth5100101.jpg?6ac8fa62
 1036009105,1036009105,Liv,"EnviLiv Advanced 2",2025,BICYCLE,ROAD,NEW,,M,"Prismatic Haze",3,2792.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/7659-1_ktz4100101.jpg?6ac8fa62
 1059001105,1059001105,Liv,"Intrigue 29 1",2024,BICYCLE,MTB,NEW,,M,"Kelp Forest",1,1667.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20177_1qj4100101.jpg?6af65ed8
-1059002105,1059002105,Liv,"Intrigue Advanced 29 1",2024,BICYCLE,MTB,NEW,,M,"Ice Age",1,2750.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20183_pictureprovider.jpg?6b120e4e
+1059002105,1059002105,Liv,"Intrigue Advanced 29 1",2024,BICYCLE,MTB,NEW,,M,"Ice Age",1,2750.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20183-2_nqj4100101.jpg?6b135fd0
 1059002104,1059002104,Liv,"Intrigue Advanced 29 1",2024,BICYCLE,MTB,NEW,,S,"Ice Age",1,2750.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20186-2_mqj4100101.jpg?6af7b050
 1059003105,1059003105,Liv,"Intrigue Advanced 29 2",2024,BICYCLE,MTB,NEW,,M,Terracotta,1,2292.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20147_tqj4100101.jpg?6af50d54
 2301096105,2301096105,Liv,"Intrigue LT 2",2023,BICYCLE,MTB,NEW,,M,"Aged Denim",1,1917.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/1818-8_2lr3100101.jpg?6ac8fa62
@@ -235,8 +235,6 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 2303405157,2303405157,Liv,"Tempt-E+ 2 29er",2024,BICYCLE,EBIKE,NEW,,L,"Aged Denim",2,1875.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/1308-3_6ps3100101.jpg?6ac8fa62
 0000167838,0000167838,Mondraker,"Anark R",2026,BICYCLE,MTB,NEW,,S,superblack,2,3399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/17386_mondraker-anark-r--superblack--2026--varianta-velikost-s.jpg?6ac8fa62
 0000167924,0000167924,Mondraker,"Arid Carbon S",2026,BICYCLE,GRAVEL,NEW,,L,superblack,1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16982_3f16005004ae491c9f92d3256ad93f18.jpg?6ad94fb9
-0000167920,0000167920,Mondraker,"Arid Carbon S",2026,BICYCLE,GRAVEL,NEW,,M/L,superblack,2,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16982_3f16005004ae491c9f92d3256ad93f18.jpg?6ad94fb9
-0000167912,0000167912,Mondraker,"Arid Carbon S",2026,BICYCLE,GRAVEL,NEW,,S,superblack,1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16982_3f16005004ae491c9f92d3256ad93f18.jpg?6ad94fb9
 0000167918,0000167918,Mondraker,"Arid Carbon S",2026,BICYCLE,GRAVEL,NEW,,M,ultraviolet,1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16985_ec33892eb8374ed085c32e37d5e81be9.jpg?6ad94fb9
 0000167922,0000167922,Mondraker,"Arid Carbon S",2026,BICYCLE,GRAVEL,NEW,,M/L,ultraviolet,1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16985_ec33892eb8374ed085c32e37d5e81be9.jpg?6ad94fb9
 0000167914,0000167914,Mondraker,"Arid Carbon S",2026,BICYCLE,GRAVEL,NEW,,S,ultraviolet,2,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16985_ec33892eb8374ed085c32e37d5e81be9.jpg?6ad94fb9
@@ -251,12 +249,8 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 0000044009,0000044009,Mondraker,"F-Podium Carbon",2025,BICYCLE,MTB,NEW,,M,"carbon/carrera blue/midnight blue",6,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16916_mondraker-f-podium-carbon--carbon-carrera-blue-midnight-blue--2025--varianta-velikost-l-.jpg?6ac8fa62
 0000044010,0000044010,Mondraker,"F-Podium Carbon",2025,BICYCLE,MTB,NEW,,S,"carbon/carrera blue/midnight blue",1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16916_mondraker-f-podium-carbon--carbon-carrera-blue-midnight-blue--2025--varianta-velikost-l-.jpg?6ac8fa62
 0000044011,0000044011,Mondraker,"F-Podium Carbon",2025,BICYCLE,MTB,NEW,,XL,"carbon/carrera blue/midnight blue",2,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16916_mondraker-f-podium-carbon--carbon-carrera-blue-midnight-blue--2025--varianta-velikost-l-.jpg?6ac8fa62
-0000041072,0000041072,Mondraker,Foxy,2023,BICYCLE,MTB,NEW,,L,"black/nimbus grey/flame red",17,2299.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16895_b7fd260fd5c8486086ff07e5efc0ceee.jpg?6ad94fb9
-0000041075,0000041075,Mondraker,Foxy,2023,BICYCLE,MTB,NEW,,XL,"black/nimbus grey/flame red",6,2299.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16895_b7fd260fd5c8486086ff07e5efc0ceee.jpg?6ad94fb9
-0000167682,0000167682,Mondraker,"Podium Carbon S",2026,BICYCLE,MTB,NEW,,L,"team issue",1,3299.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/17241_3208425de033448b98fc1d9727921e17.jpg?6ad94fb9
 0000041061,0000041061,Mondraker,Raze,2025,BICYCLE,MTB,NEW,,S,"black/dirty white",1,1919.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16886_e210621bddf34376ac9cc3b767f34ed6.jpg?6adbf2c4
 0000167989,0000167989,Mondraker,"Scree S 800",2026,BICYCLE,EBIKE,NEW,,M/L,"flame red",2,4659.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/17084_609ae68b6d224e92af35267f04a15611.jpg?6ad94fb9
-0000168032,0000168032,Mondraker,"Sly R",2026,BICYCLE,EBIKE,NEW,,M/L,"optic white",1,5999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16988_2162c1ef3b7e453bb863c23103b6f9e4.jpg?6ad94fb9
 3MD010.23101-L,3MD010.23101-L,Mondraker,"horské kolo MONDRAKER Foxy",2023,BICYCLE,MTB,NEW,,L,"black/nimbus grey/flame red",10,2560.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/7080-1_mondraker-nimbus.jpg?6ac8fa62
 3MD010.23101-M,3MD010.23101-M,Mondraker,"horské kolo MONDRAKER Foxy",2023,BICYCLE,MTB,NEW,,M,"black/nimbus grey/flame red",10,2560.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/7080-1_mondraker-nimbus.jpg?6ac8fa62
 3MD010.23101-S,3MD010.23101-S,Mondraker,"horské kolo MONDRAKER Foxy",2023,BICYCLE,MTB,NEW,,S,"black/nimbus grey/flame red",1,2560.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/7080-1_mondraker-nimbus.jpg?6ac8fa62
