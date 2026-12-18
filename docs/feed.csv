@@ -61,8 +61,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1074022106,1074022106,Giant,"Propel Advanced Pro 0-Di2",2026,BICYCLE,ROAD,NEW,,M/L,"Prismatic Haze",1,6599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11393_lxh5100101.jpg?6ac8fa62
 1074019105,1074019105,Giant,"Propel Advanced Pro 1",2026,BICYCLE,ROAD,NEW,,M,"Midnight Moon",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12392_v2i5100101.jpg?6ac8fa62
 1074019106,1074019106,Giant,"Propel Advanced Pro 1",2026,BICYCLE,ROAD,NEW,,M/L,"Midnight Moon",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12620_v2i5100101.jpg?6ac8fa62
-1077001104,1077001104,Giant,"Reign Advanced 1",2024,BICYCLE,MTB,NEW,,S,"Digital Blurple",2,4583.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21470_sgi4100101.jpg?6b21e053
-1077002105,1077002105,Giant,"Reign Advanced 2",2024,BICYCLE,MTB,NEW,,M,Sangria/Carbon,3,3625.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20198_ehi4100101.jpg?6af65eda
+1077002105,1077002105,Giant,"Reign Advanced 2",2024,BICYCLE,MTB,NEW,,M,Sangria/Carbon,1,3625.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20198_ehi4100101.jpg?6af65eda
 1080018287,1080018287,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,L,"Ocean Wave",3,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11180_ujd5100101.jpg?6ac8fa62
 1080018285,1080018285,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M,"Ocean Wave",3,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11186_sjd5100101.jpg?6ac8fa62
 1080018286,1080018286,Giant,"Revolt 0",2026,BICYCLE,GRAVEL,NEW,,M/L,"Ocean Wave",2,1999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16808_tjd5100101.jpg?6ac8fa62
@@ -119,6 +118,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1089002145,1089002145,Giant,"Stance 29 1",2024,BICYCLE,MTB,NEW,,M,"Metallic Black",5,2249.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4167-8_qii4100101.jpg?6ac8fa62
 5300001107W,5300001107W,Giant,"Stance-E+ 0",2027,BICYCLE,EBIKE,NEW,,L,"Deep Lake/Black",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13976_j6y5100101.jpg?6ac8fa62
 5300001105W,5300001105W,Giant,"Stance-E+ 0",2027,BICYCLE,EBIKE,NEW,,M,"Deep Lake/Black",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/14045_j6y5100101.jpg?6af65ed6
+5300001104W,5300001104W,Giant,"Stance-E+ 0",2027,BICYCLE,EBIKE,NEW,,S,"Deep Lake/Black",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13979_j6y5100101.jpg?6ac8fa62
 5300002107W,5300002107W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,L,Almond/Black,1,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16796_78y5100101.jpg?6af65ed6
 5300002105W,5300002105W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,M,Almond/Black,3,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16679_78y5100101.jpg?6ac8fa62
 5300002104W,5300002104W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,S,Almond/Black,2,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13985_78y5100101.jpg?6ac8fa62
@@ -220,6 +220,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 5310004104W,5310004104W,Liv,"Embolden-E+ 0",2027,BICYCLE,EBIKE,NEW,,S,Atmosphere/Black,3,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/14030_3by5100101.jpg?6ac8fa62
 5310005105W,5310005105W,Liv,"Embolden-E+ 1",2027,BICYCLE,EBIKE,NEW,,M,"Pale Moss/Black",4,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13961_fcy5100101.jpg?6af50d54
 5310005104W,5310005104W,Liv,"Embolden-E+ 1",2027,BICYCLE,EBIKE,NEW,,S,"Pale Moss/Black",2,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/14033_fcy5100101.jpg?6ac8fa62
+5310005103W,5310005103W,Liv,"Embolden-E+ 1",2027,BICYCLE,EBIKE,NEW,,XS,"Pale Moss/Black",1,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/17296_fcy5100101.jpg?6ac8fa62
 2303325107,2303325107,Liv,"Embolden-E+ 2",2023,BICYCLE,EBIKE,NEW,,L,"Cosmos Navy",1,2292.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21449_ygq3100101.jpg?6b208ed3
 5310006107W,5310006107W,Liv,"Embolden-E+ 2",2027,BICYCLE,EBIKE,NEW,,L,"Slate Gray/Black",1,4099.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16667_bdy5100101.jpg?6af50d54
 5310006105W,5310006105W,Liv,"Embolden-E+ 2",2027,BICYCLE,EBIKE,NEW,,M,"Slate Gray/Black",2,4099.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16670_bdy5100101.jpg?6ac8fa62
@@ -243,7 +244,6 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 5700000184,5700000184,Liv,Lurra-E+,2026,BICYCLE,EBIKE,NEW,,S,"Lunar Eclipse",2,3399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/10791-1_7hn5100101.jpg?6ac8fa62
 5700000183,5700000183,Liv,Lurra-E+,2026,BICYCLE,EBIKE,NEW,,XS,"Lunar Eclipse",1,3399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/10794-1_6hn5100101.jpg?6ac8fa62
 5700002185W,5700002185W,Liv,"Lurra-E+ 1",2027,BICYCLE,MTB,NEW,,M,"Desert Pearl",1,3749.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20360-8_4nm6100101.jpg?6b14b151
-5700002184W,5700002184W,Liv,"Lurra-E+ 1",2027,BICYCLE,EBIKE,NEW,,S,"Desert Pearl",1,3749.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20363-8_4nm6100101.jpg?6b14b151
 5700003185W,5700003185W,Liv,"Lurra-E+ 2",2027,BICYCLE,MTB,NEW,,M,"Aurora Noise",1,3449.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20366_0om6100101.jpg?6b14b151
 5700003184W,5700003184W,Liv,"Lurra-E+ 2",2027,BICYCLE,EBIKE,NEW,,S,"Aurora Noise",1,3449.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/20369_0om6100101.jpg?6b14b151
 1072002104,1072002104,Liv,"Pique Advanced 29 1",2024,BICYCLE,MTB,NEW,,S,"Raw Carbon",1,6042.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4233-1_ois4100101.jpg?6af50d52
