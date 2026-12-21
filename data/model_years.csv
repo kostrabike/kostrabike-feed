@@ -3,23 +3,30 @@ key,brand,model,color,year,status,candidates,source,checked
 "giant|anthem advanced 29 4|marsdust",Giant,"Anthem Advanced 29 4","Mars Dust",2025,match,2025,https://www.giant-bicycles.com/cz/anthem-advanced-29-4-2025,2026-11-11
 "giant|anthem advanced pro 29 3|phoenixfire",Giant,"Anthem Advanced Pro 29 3","Phoenix Fire",2023,match,2023,https://www.giant-bicycles.com/cz/anthem-advanced-pro-29-3-2023,2026-11-11
 "giant|anthem advanced sl 1|rainbowblack",Giant,"Anthem Advanced SL 1","Rainbow Black",2026,match,2026,https://www.giant-bicycles.com/nl/anthem-advanced-sl-1,2026-11-11
+"giant|anthem advanced sl 2|carbonshoreline",Giant,"Anthem Advanced SL 2",Carbon/Shoreline,2027,match,2027,https://www.giant-bicycles.com/cz/anthem-advanced-sl-2-2027,2026-12-21
 "giant|anthem advanced sl 2|marianablue",Giant,"Anthem Advanced SL 2","Mariana Blue",2026,match,2026,https://www.giant-bicycles.com/nl/anthem-advanced-sl-2,2026-11-11
 "giant|anthem advanced sl 3|rainbowcobalt",Giant,"Anthem Advanced SL 3","Rainbow Cobalt",2027,match,2027,https://www.giant-bicycles.com/cz/anthem-advanced-sl-3-2027,2026-11-11
+"giant|anthem advanced sl se|rawcarbon",Giant,"Anthem Advanced SL SE","Raw Carbon",,nomatch,"na webe: 2026",,2026-12-21
 "giant|anthem x advanced sl 2|darkjungle",Giant,"Anthem X Advanced SL 2","Dark Jungle",2026,match,2026,https://www.giant-bicycles.com/nl/anthem-x-advanced-sl-2,2026-11-11
 "giant|anthem x advanced sl 3|rawcarbon",Giant,"Anthem X Advanced SL 3","Raw Carbon",,nomatch,"na webe: 2026",,2026-11-11
+"giant|contend ar 0|arcticlight",Giant,"Contend AR 0","Arctic Light",2027,match,2027,https://www.giant-bicycles.com/cz/contend-ar-0-2027,2026-12-21
 "giant|contend ar 1|abyssblack",Giant,"Contend AR 1","Abyss Black",2026,match,2026,https://www.giant-bicycles.com/nl/contend-ar-1,2026-11-11
 "giant|contend ar 1|frostsilver",Giant,"Contend AR 1","Frost Silver",2025,match,2025,https://www.giant-bicycles.com/nl/contend-ar-1-2025,2026-11-11
 "giant|contend ar 2|darkiridescent",Giant,"Contend AR 2","Dark iridescent",2025,match,2025,https://www.giant-bicycles.com/cz/contend-ar-2-2025,2026-11-11
 "giant|defy advanced 1|frostsilver",Giant,"Defy Advanced 1","Frost Silver",2025,match,2025,https://www.giant-bicycles.com/nl/defy-advanced-1-2025,2026-11-11
+"giant|defy advanced 1|obsidianpulse",Giant,"Defy Advanced 1","Obsidian Pulse",2027,match,2027,https://www.giant-bicycles.com/nl/defy-advanced-1-2027,2026-12-21
 "giant|defy advanced 1|solarflare",Giant,"Defy Advanced 1","Solar Flare",,nomatch,"na webe: 2024/2025/2026/2027",,2026-12-12
 "giant|defy advanced 1|thundercloud",Giant,"Defy Advanced 1",Thundercloud,2026,match,2026,https://www.giant-bicycles.com/nl/defy-advanced-1,2026-11-11
 "giant|defy advanced 2|abyssblack",Giant,"Defy Advanced 2","Abyss Black",2026,match,2026,https://www.giant-bicycles.com/nl/defy-advanced-2,2026-11-11
+"giant|defy advanced 2|pearlwhite",Giant,"Defy Advanced 2","Pearl White",2027,match,2027,https://www.giant-bicycles.com/nl/defy-advanced-2-2027,2026-12-21
+"giant|defy advanced 2|tidalgreen",Giant,"Defy Advanced 2","Tidal Green",2027,match,2027,https://www.giant-bicycles.com/nl/defy-advanced-2-2027,2026-12-21
 "giant|defy advanced pro 0|interstellar",Giant,"Defy Advanced Pro 0",Interstellar,2025,match,2025,https://www.giant-bicycles.com/cz/defy-advanced-pro-0-2025,2026-11-11
 "giant|defy advanced pro 0|marianablue",Giant,"Defy Advanced Pro 0","Mariana Blue",2026,match,2026,https://www.giant-bicycles.com/nl/defy-advanced-pro-0,2026-11-11
 "giant|defy advanced pro 1|meteorstorm",Giant,"Defy Advanced Pro 1","Meteor Storm",2025,match,2025,https://www.giant-bicycles.com/cz/defy-advanced-pro-1-2025,2026-11-11
 "giant|defy advanced-e+ elite 1|meteorstorm",Giant,"Defy Advanced-E+ Elite 1","Meteor Storm",,nomatch,"na webe: 2025/2026",,2026-12-12
 "giant|defy advanced-e+ elite 2|mercury",Giant,"Defy Advanced-E+ Elite 2",Mercury,,nomatch,"na webe: 2025/2026",,2026-12-12
 "giant|defy advanced-e+ elite ar|midnightmoon",Giant,"Defy Advanced-E+ Elite AR","Midnight Moon",,nopage,,,2026-12-12
+"giant|defy advanced-ui2|tempestpurple",Giant,"Defy Advanced-Ui2","Tempest Purple",2027,match,2027,https://www.giant-bicycles.com/nl/defy-advanced-ui2-2027,2026-12-21
 "giant|explore-e+ 1 dd|metallicnavy",Giant,"Explore-E+ 1 DD","Metallic Navy",2026,match,2026,https://www.giant-bicycles.com/cz/explore-eplus-1-dd,2026-11-11
 "giant|explore-e+ 1 dd|mistyforest",Giant,"Explore-E+ 1 DD","Misty Forest",2023,match,2023,https://www.giant-bicycles.com/cz/explore-eplus-1-dd-2023,2026-11-11
 "giant|explore-e+ 1 pro sta|truffle",Giant,"Explore-E+ 1 Pro STA",Truffle,,nomatch,"na webe: 2027",,2026-12-12
@@ -43,13 +50,18 @@ giant|fathom-e+|deeplake,Giant,Fathom-E+,"Deep lake",,nopage,,,2026-12-12
 "giant|lurra-e+ 2|seasparkle",Giant,"Lurra-E+ 2","Sea Sparkle",,nopage,,,2026-11-11
 "giant|lurra-e+ ex|graydawn",Giant,"Lurra-E+ EX","Gray Dawn",,nopage,,,2026-11-11
 giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
+"giant|propel advanced 1|carbon",Giant,"Propel Advanced 1",Carbon,2027,match,2027,https://www.giant-bicycles.com/nl/propel-advanced-1-2027,2026-12-21
+"giant|propel advanced 1|meteorstorm",Giant,"Propel Advanced 1","Meteor Storm",2027,match,2027,https://www.giant-bicycles.com/nl/propel-advanced-1-2027,2026-12-21
 "giant|propel advanced 2|machblue",Giant,"Propel Advanced 2","Mach Blue",,ambiguous,2026/2027,"https://www.giant-bicycles.com/cz/propel-advanced-2 https://www.giant-bicycles.com/nl/propel-advanced-2-2027",2026-12-12
 "giant|propel advanced 2|white",Giant,"Propel Advanced 2",White,2027,match,2027,https://www.giant-bicycles.com/nl/propel-advanced-2-2027,2026-11-11
 "giant|propel advanced pro 0-di2|abyssteal",Giant,"Propel Advanced Pro 0-Di2","Abyss Teal",2027,match,2027,https://www.giant-bicycles.com/nl/propel-advanced-pro-0-di2-2027,2026-11-11
 "giant|propel advanced pro 0-di2|obsidianpulse",Giant,"Propel Advanced Pro 0-Di2","Obsidian Pulse",2027,match,2027,https://www.giant-bicycles.com/nl/propel-advanced-pro-0-di2-2027,2026-11-11
 "giant|propel advanced pro 0-di2|oceantwilight",Giant,"Propel Advanced Pro 0-Di2","Ocean Twilight",2025,match,2025,https://www.giant-bicycles.com/nl/propel-advanced-pro-0-di2-2025,2026-11-11
 "giant|propel advanced pro 0-di2|prismatichaze",Giant,"Propel Advanced Pro 0-Di2","Prismatic Haze",2026,match,2026,https://www.giant-bicycles.com/sk/propel-advanced-pro-0--di2-,2026-11-11
+"giant|propel advanced pro 1-di2|cryosilver",Giant,"Propel Advanced Pro 1-Di2","Cryo Silver",2027,match,2027,https://www.giant-bicycles.com/cz/propel-advanced-pro-1-di2-2027,2026-12-21
 "giant|propel advanced pro 1|midnightmoon",Giant,"Propel Advanced Pro 1","Midnight Moon",2026,match,2026,https://www.giant-bicycles.com/sk/propel-advanced-pro-1,2026-11-11
+"giant|propel advanced pro-da|supernovagrey",Giant,"Propel Advanced Pro-DA","Supernova Grey",2027,match,2027,https://www.giant-bicycles.com/nl/propel-advanced-pro-da-2027,2026-12-21
+"giant|reign 1|marsdust",Giant,"Reign 1","Mars Dust",,nopage,,,2026-12-21
 "giant|reign 2|blackmetal",Giant,"Reign 2",Black/Metal,,nopage,,,2026-12-12
 "giant|reign advanced 1|digitalblurple",Giant,"Reign Advanced 1","Digital Blurple",2024,match,2024,https://www.giant-bicycles.com/cz/reign-advanced-1-2024,2026-12-16
 "giant|reign advanced 2|sangriacarbon",Giant,"Reign Advanced 2",Sangria/Carbon,2024,match,2024,https://www.giant-bicycles.com/cz/reign-advanced-2-2024,2026-11-13
@@ -88,6 +100,7 @@ giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
 "giant|stance-e+ 2|desertsageblack",Giant,"Stance-E+ 2","Desert Sage/Black",2027,match,2027,https://www.giant-bicycles.com/cz/stance-eplus-2-2027,2026-11-11
 "giant|stance-e+ 2|indigoblack",Giant,"Stance-E+ 2",Indigo/Black,2027,match,2027,https://www.giant-bicycles.com/cz/stance-eplus-2-2027,2026-12-17
 "giant|stance-e+ ex|charcoalplum",Giant,"Stance-E+ EX","Charcoal Plum",,nopage,,,2026-12-12
+giant|stance|black,Giant,Stance,Black,,nopage,,,2026-12-21
 "giant|stp 26-giant|quicksilver",Giant,"STP 26-Giant",Quicksilver,,nopage,,,2026-12-16
 "giant|stp 26-liv|quicksilver",Giant,"STP 26-Liv",Quicksilver,,nopage,,,2026-12-12
 "giant|talon-e+ 1 29er|shalegreen",Giant,"Talon-E+ 1 29er","Shale Green",,nopage,,,2026-12-12
@@ -112,6 +125,7 @@ giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
 "giant|tcr advanced 2-kom|illusionwhite",Giant,"TCR Advanced 2-KOM","Illusion White",2025,match,2025,https://www.giant-bicycles.com/cz/tcr-advanced-2-kom-2025,2026-11-11
 "giant|tcr advanced 2-kom|stealthchrome",Giant,"TCR Advanced 2-KOM","Stealth Chrome",2026,match,2026,https://www.giant-bicycles.com/sk/tcr-advanced-2--kom-,2026-11-11
 "giant|tcr advanced pro 0-axs|carbon",Giant,"TCR Advanced Pro 0-AXS",Carbon,2026,match,2026,https://www.giant-bicycles.com/sk/tcr-advanced-pro-0--axs-,2026-11-11
+"giant|tcr advanced pro 0-axs|midnightmoon",Giant,"TCR Advanced Pro 0-AXS","Midnight Moon",2026,match,2026,https://www.giant-bicycles.com/nl/tcr-advanced-pro-0--axs-,2026-12-21
 "giant|tcr advanced pro 0-di2|carbon",Giant,"TCR Advanced Pro 0-Di2",Carbon,2026,match,2026,https://www.giant-bicycles.com/nl/tcr-advanced-pro-0--di2-,2026-11-11
 "giant|tcr advanced pro 0-di2|mercury",Giant,"TCR Advanced Pro 0-Di2",Mercury,2025,match,2025,https://www.giant-bicycles.com/cz/tcr-advanced-pro-0-di2-2025,2026-11-11
 "giant|tcr advanced pro 0-di2|midnightmoon",Giant,"TCR Advanced Pro 0-Di2","Midnight Moon",2026,match,2026,https://www.giant-bicycles.com/sk/tcr-advanced-pro-0--di2-,2026-11-11
@@ -119,6 +133,7 @@ giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
 "giant|tcr advanced pro 1-di2|techsilver",Giant,"TCR Advanced Pro 1-Di2","Tech Silver",2026,match,2026,https://www.giant-bicycles.com/nl/tcr-advanced-pro-1-di2,2026-11-11
 "giant|tcr advanced pro 2 disc|phoenixfire",Giant,"TCR Advanced Pro 2 Disc","Phoenix Fire",,nopage,,,2026-12-14
 "giant|tcr advanced sl 1 disc-di2|airglow",Giant,"TCR Advanced SL 1 Disc-Di2",Airglow,,nopage,,,2026-11-24
+"giant|tcr advanced sl 1-axs|darkchrome",Giant,"TCR Advanced SL 1-AXS","Dark Chrome",2026,match,2026,https://www.giant-bicycles.com/cz/tcr-advanced-sl-1-axs,2026-12-21
 "giant|tcx advanced pro 2|kelpforest",Giant,"TCX Advanced Pro 2","Kelp Forest",,nopage,,,2026-12-12
 "giant|tcx advanced pro 2|messier",Giant,"TCX Advanced Pro 2",Messier,,nopage,,,2026-12-12
 "giant|trance advanced 29 1|bluedragonfly",Giant,"Trance Advanced 29 1","Blue Dragonfly",2024,match,2024,https://www.giant-bicycles.com/nl/trance-advanced-29-1-2024,2026-11-11
@@ -142,6 +157,7 @@ giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
 "liv|amiti-e+ 4|clearsky",Liv,"Amiti-E+ 4","Clear Sky",2026,match,2026,https://www.liv-cycling.com/sk/amiti-eplus-4,2026-11-11
 "liv|avail advanced 1|ironrougecarbon",Liv,"Avail Advanced 1","Iron Rouge/Carbon",2026,match,2026,https://www.liv-cycling.com/nl/avail-advanced-1,2026-11-11
 "liv|avail advanced 1|mechanicrose",Liv,"Avail Advanced 1","Mechanic Rose",2025,match,2025,https://www.liv-cycling.com/nl/avail-advanced-1-2025,2026-11-11
+"liv|avail advanced 2|cosmicdust",Liv,"Avail Advanced 2","Cosmic Dust",2027,match,2027,https://www.liv-cycling.com/nl/avail-advanced-2-2027,2026-12-21
 "liv|avail advanced 2|moonstonegray",Liv,"Avail Advanced 2",Moonstone/Gray,2026,match,2026,https://www.liv-cycling.com/nl/avail-advanced-2,2026-11-11
 "liv|avail advanced pro 0|carbon",Liv,"Avail Advanced Pro 0",Carbon,,ambiguous,2024/2026,"https://www.liv-cycling.com/cz/avail-advanced-pro-0-2024 https://www.liv-cycling.com/cz/avail-advanced-pro-0",2026-12-12
 "liv|avail advanced pro 1|goldenhaze",Liv,"Avail Advanced Pro 1","Golden Haze",2024,match,2024,https://www.liv-cycling.com/sk/avail-advanced-pro-1-2024,2026-11-11
@@ -162,8 +178,12 @@ giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
 "liv|embolden-e+ 1|palemossblack",Liv,"Embolden-E+ 1","Pale Moss/Black",2027,match,2027,https://www.liv-cycling.com/sk/embolden-eplus-1-2027,2026-11-11
 "liv|embolden-e+ 2|cosmosnavy",Liv,"Embolden-E+ 2","Cosmos Navy",2023,match,2023,https://www.liv-cycling.com/sk/embolden-eplus-2-2023,2026-12-16
 "liv|embolden-e+ 2|slategrayblack",Liv,"Embolden-E+ 2","Slate Gray/Black",2027,match,2027,https://www.liv-cycling.com/sk/embolden-eplus-2-2027,2026-11-11
+liv|embolden|palemoss,Liv,Embolden,"Pale Moss",,nomatch,"na webe: 2026",,2026-12-21
 "liv|enviliv advanced 1|thundercloud",Liv,"EnviLiv Advanced 1",Thundercloud,2026,match,2026,https://www.liv-cycling.com/sk/enviliv-advanced-1,2026-11-11
+"liv|enviliv advanced 2|midnightpine",Liv,"EnviLiv Advanced 2","Midnight Pine",2027,match,2027,https://www.liv-cycling.com/nl/enviliv-advanced-2-2027,2026-12-21
 "liv|enviliv advanced 2|prismatichaze",Liv,"EnviLiv Advanced 2","Prismatic Haze",2025,match,2025,https://www.liv-cycling.com/sk/enviliv-advanced-2-2025,2026-11-11
+"liv|enviliv advanced pro 0-di2|emberviolet",Liv,"EnviLiv Advanced Pro 0-Di2","Ember Violet",2027,match,2027,https://www.liv-cycling.com/nl/enviliv-advanced-pro-0-di2-2027,2026-12-21
+"liv|enviliv advanced pro 1-axs|supernovagrey",Liv,"EnviLiv Advanced Pro 1-AXS","Supernova Grey",2027,match,2027,https://www.liv-cycling.com/nl/enviliv-advanced-pro-1-axs-2027,2026-12-21
 "liv|intrigue 29 2|pistachio",Liv,"Intrigue 29 2",Pistachio,,nopage,,,2026-12-12
 "liv|intrigue advanced 29 2|terracotta",Liv,"Intrigue Advanced 29 2",Terracotta,2024,match,2024,https://www.liv-cycling.com/cz/intrigue-advanced-29-2-2024,2026-11-12
 "liv|intrigue lt 2|ageddenim",Liv,"Intrigue LT 2","Aged Denim",2023,match,2023,https://www.liv-cycling.com/sk/intrigue-lt-2-2023,2026-11-11
@@ -175,6 +195,8 @@ giant|lurra-e+|lunareclipse,Giant,Lurra-E+,"Lunar Eclipse",,nopage,,,2026-11-11
 "liv|langma advanced 1-pc|mechanicrose",Liv,"Langma Advanced 1-PC","Mechanic Rose",2025,match,2025,https://www.liv-cycling.com/sk/langma-advanced-1-pc-2025,2026-11-11
 "liv|langma advanced 1-pc|meteoritemist",Liv,"Langma Advanced 1-PC","Meteorite Mist",,nomatch,"na webe: 2025/2027",,2026-12-12
 "liv|langma advanced 1-qom|meteoritemist",Liv,"Langma Advanced 1-QOM","Meteorite Mist",2026,match,2026,https://www.liv-cycling.com/sk/langma-advanced-1-qom,2026-11-11
+"liv|langma advanced 2-pc|nativegrey",Liv,"Langma Advanced 2-PC","Native Grey",,nomatch,"na webe: 2027",,2026-12-21
+"liv|langma advanced 2-qom|nativegrey",Liv,"Langma Advanced 2-QOM","Native Grey",2026,match,2026,https://www.liv-cycling.com/cz/langma-advanced-2-qom,2026-12-21
 "liv|langma advanced 2-qom|prismatichaze",Liv,"Langma Advanced 2-QOM","Prismatic Haze",2025,match,2025,https://www.liv-cycling.com/sk/langma-advanced-2-qom-2025,2026-11-11
 "liv|langma advanced pro 0-pc|thundercloud",Liv,"Langma Advanced Pro 0-PC",Thundercloud,,nomatch,"na webe: 2025/2027",,2026-12-12
 "liv|lurra-e+ 1|desertpearl",Liv,"Lurra-E+ 1","Desert Pearl",2027,match,2027,https://www.liv-cycling.com/cz/lurra-eplus-1-2027,2026-12-08
@@ -186,6 +208,8 @@ liv|lurra-e+|lunareclipse,Liv,Lurra-E+,"Lunar Eclipse",2026,match,2026,https://w
 "liv|pique advanced 29 2|goldenhaze",Liv,"Pique Advanced 29 2","Golden Haze",2024,match,2024,https://www.liv-cycling.com/nl/pique-advanced-29-2-2024,2026-11-11
 "liv|pique advanced 29 3|iceage",Liv,"Pique Advanced 29 3","Ice Age",2024,match,2024,https://www.liv-cycling.com/nl/pique-advanced-29-3-2024,2026-11-11
 "liv|pique advanced sl 3|deepcoveseasparkle",Liv,"Pique Advanced SL 3","Deep Cove / Sea Sparkle",2026,match,2026,https://www.liv-cycling.com/nl/pique-advanced-sl-3,2026-11-11
+"liv|pique x advanced sl 2|whitecarbon",Liv,"Pique X Advanced SL 2",White/Carbon,2026,match,2026,https://www.liv-cycling.com/cz/pique-x-advanced-sl-2,2026-12-21
+"liv|pique x advanced sl 3|mechanicrosecarbon",Liv,"Pique X Advanced SL 3","Mechanic Rose/Carbon",2026,match,2026,https://www.liv-cycling.com/cz/pique-x-advanced-sl-3,2026-12-21
 "liv|tempt-e+ box|lunareclipse",Liv,"Tempt-E+ BOX","Lunar Eclipse",,nopage,,,2026-12-17
 "liv|tempt-e+ ex box|sandshell",Liv,"Tempt-E+ EX BOX",Sandshell,,nopage,,,2026-12-12
 "liv|tempt-e+ ex|dustyblue",Liv,"Tempt-E+ EX","Dusty Blue",2023,match,2023,https://www.liv-cycling.com/cz/tempt-eplus-ex-2023,2026-11-11
