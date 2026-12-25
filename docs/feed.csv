@@ -22,6 +22,8 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1024025186,1024025186,Giant,"Contend AR 1",2026,BICYCLE,ROAD,NEW,,M/L,"Abyss Black",1,1799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12590_lsh5100101.jpg?6ac8fa62
 1024019116,1024019116,Giant,"Contend AR 1",2025,BICYCLE,ROAD,NEW,,M/L,"Frost Silver",1,1529.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4563-1_mxz4100101.jpg?6b2c6c4d
 1024020118,1024020118,Giant,"Contend AR 2",2025,BICYCLE,ROAD,NEW,,XL,"Dark iridescent",1,1529.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9219_gyz4100101.jpg?6ac8fa62
+1031028146,1031028146,Giant,"Defy Advanced 0",2027,BICYCLE,ROAD,NEW,,M/L,"Supernova Grey",1,3799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21836_2ci6100101.jpg?6b2877c7
+1031029245,1031029245,Giant,"Defy Advanced 1",2027,BICYCLE,ROAD,NEW,,M,"Cryo Silver",1,3399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21815_9ci6100101.jpg?6b2877c6
 1031011147,1031011147,Giant,"Defy Advanced 1",2025,BICYCLE,ROAD,NEW,,L,"Frost Silver",1,3333.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4263-1_gzz4100101.jpg?6ac8fa62
 1031029145,1031029145,Giant,"Defy Advanced 1",2027,BICYCLE,ROAD,NEW,,M,"Obsidian Pulse",1,3399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21818_3ci6100101.jpg?6b2877c6
 1031029146,1031029146,Giant,"Defy Advanced 1",2027,BICYCLE,ROAD,NEW,,M/L,"Obsidian Pulse",1,3399.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21908_3ci6100101.jpg?6b2877cb
@@ -132,6 +134,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1079014247,1079014247,Giant,"Revolt Advanced 1",2025,BICYCLE,GRAVEL,NEW,,L,Steampunk,2,3083.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/7623_laz4100101.jpg?6adbf2c1
 1079014246,1079014246,Giant,"Revolt Advanced 1",2025,BICYCLE,GRAVEL,NEW,,M/L,Steampunk,1,3083.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4533-4_laz4100101.jpg?6ae92fcc
 1079014244,1079014244,Giant,"Revolt Advanced 1",2026,BICYCLE,GRAVEL,NEW,,S,Steampunk,1,3083.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/5052-4_laz4100101.jpg?6b2877c8
+1080024147,1080024147,Giant,"Revolt Advanced 2",2026,BICYCLE,GRAVEL,NEW,,L,Carbon,1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11255_4dd5100101.jpg?6ac8fa62
 1080024145,1080024145,Giant,"Revolt Advanced 2",2026,BICYCLE,GRAVEL,NEW,,M,Carbon,5,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/10149-1_4dd5100101.jpg?6ac8fa62
 1080024146,1080024146,Giant,"Revolt Advanced 2",2026,BICYCLE,GRAVEL,NEW,,M/L,Carbon,8,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9825_4dd5100101.jpg?6ac8fa62
 1080024144,1080024144,Giant,"Revolt Advanced 2",2026,BICYCLE,GRAVEL,NEW,,S,Carbon,1,3199.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11324_4dd5100101.jpg?6ac8fa62
@@ -141,7 +144,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1079015246,1079015246,Giant,"Revolt Advanced 2",2025,BICYCLE,GRAVEL,NEW,,M/L,"Solar Flare",3,2929.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4617-2_xjy4100101.jpg?6ac8fa62
 1080022147,1080022147,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,L,Aquarium,6,2799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16805_rkg5100101.jpg?6ac8fa62
 1080022147666,1080022147666,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,L,Aquarium,1,2769.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9828_revolt-aquarium.jpg?6ac8fa62
-1080022145,1080022145,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,M,Aquarium,7,2799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9831_rkg5100101.jpg?6ac8fa62
+1080022145,1080022145,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,M,Aquarium,8,2799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9831_rkg5100101.jpg?6ac8fa62
 1080022146,1080022146,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,M/L,Aquarium,6,2799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9834_rkg5100101.jpg?6ac8fa62
 1080022144,1080022144,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,S,Aquarium,1,2799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11237_eql5100101.jpg?6ac8fa62
 1080022148,1080022148,Giant,"Revolt Advanced 3",2026,BICYCLE,GRAVEL,NEW,,XL,Aquarium,3,2799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/9837_rkg5100101.jpg?6ac8fa62
@@ -156,6 +159,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 5300001107W,5300001107W,Giant,"Stance-E+ 0",2027,BICYCLE,EBIKE,NEW,,L,"Deep Lake/Black",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13976_j6y5100101.jpg?6ac8fa62
 5300001105W,5300001105W,Giant,"Stance-E+ 0",2027,BICYCLE,EBIKE,NEW,,M,"Deep Lake/Black",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/14045_j6y5100101.jpg?6af65ed6
 5300001104W,5300001104W,Giant,"Stance-E+ 0",2027,BICYCLE,EBIKE,NEW,,S,"Deep Lake/Black",1,5599.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13979_j6y5100101.jpg?6ac8fa62
+5300002107W,5300002107W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,L,Almond/Black,1,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16796_78y5100101.jpg?6af65ed6
 5300002105W,5300002105W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,M,Almond/Black,3,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16679_78y5100101.jpg?6ac8fa62
 5300002104W,5300002104W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,S,Almond/Black,2,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13985_78y5100101.jpg?6ac8fa62
 5300002207W,5300002207W,Giant,"Stance-E+ 1",2027,BICYCLE,EBIKE,NEW,,L,Charcoal/Black,3,4649.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/16676_d8y5100101.jpg?6ac8fa62
@@ -245,6 +249,7 @@ product_id,variant_id,brand,model,model_year,product_type,category,condition,con
 1119017218,1119017218,Giant,"XTC SLR 29 1",2025,BICYCLE,MTB,NEW,,XL,"Mars Dust",1,1799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/4452-1_d3z4100101.jpg?6ac8fa62
 1119009114,1119009114,Giant,"XTC SLR 29 1",2024,BICYCLE,MTB,NEW,,S,"Sea Sparkle",1,1667.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/3876-1_lrh4100101.jpg?6af50d52
 5230005104,5230005104,Liv,"Amiti-E+ 4",2026,BICYCLE,EBIKE,NEW,,S,"Clear Sky",2,2999.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/13946_mgn5100101.jpg?6ac8fa62
+1017038144,1017038144,Liv,"Avail Advanced 0",2027,BICYCLE,ROAD,NEW,,S,"Supernova Grey",1,3799.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21800_0bi6100101.jpg?6b2877c8
 1017031147,1017031147,Liv,"Avail Advanced 1",2026,BICYCLE,ROAD,NEW,,L,"Iron Rouge/Carbon",1,3699.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/21746_aoh5100101.jpg?6b2877c5
 1017031145,1017031145,Liv,"Avail Advanced 1",2026,BICYCLE,ROAD,NEW,,M,"Iron Rouge/Carbon",1,3699.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/11258_aoh5100101.jpg?6ac8fa62
 1017031144,1017031144,Liv,"Avail Advanced 1",2026,BICYCLE,ROAD,NEW,,S,"Iron Rouge/Carbon",1,3699.00,https://cdn.myshoptet.com/usr/www.kostrabike.sk/user/shop/orig/12575_aoh5100101.jpg?6ac8fa62
